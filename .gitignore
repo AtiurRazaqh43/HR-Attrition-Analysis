@@ -1,0 +1,14 @@
+# Excel temporary / lock files
+~$*.xlsx
+~$*.xls
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python artifacts (if analysis scripts are added later)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
